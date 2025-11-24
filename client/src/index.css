@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-slate-50 text-slate-900; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+.btn { @apply px-3 py-1 rounded shadow-sm bg-sky-600 text-white hover:bg-sky-700; }
+.input { @apply border rounded px-2 py-1; }
+.card { @apply bg-white rounded shadow-sm p-4; }
